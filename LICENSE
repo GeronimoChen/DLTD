@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2023 Xingzhuo Chen (陈星卓)
+Copyright (c) 2026 Xingzhuo Chen (陈星卓)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,159 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE AND NO PROPRIETARY AI) shall be included in all copies or
+   substantial portions of the Work. Any redistribution, sublicense, or
+   derivative work (including trained weights, datasets, or benchmarks
+   derived from the Work) must remain subject to Section 2. Any
+   purported license or sublicense to an Excluded Party is void.
+   Exception: the Weights of an Open-Weight Model need only remain
+   subject to Section 2 as it applies to the parties described in
+   Section 2(a)(i) to (a)(iii), and need only carry a notice to that
+   effect, unless the Work itself includes model weights from which
+   they are derived. This exception grants no Excluded Party any right
+   in the Work.
+
+2. NO CLAUDE AND NO PROPRIETARY AI: EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates;
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its
+             Affiliates; and
+       (iv)  any other person, entity, or automated system, to the
+             extent it uses the Work for Model Development of a
+             Proprietary AI Model.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website, or Publicly Releasing the Weights of an Open-Weight
+       Model, does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services, including those
+       operated by an Excluded Party, for their own purposes and not on
+       behalf of any Excluded Party. Sending the Work to such a tool or
+       service is not providing it to an Excluded Party if the licensee
+       does not opt in to the use of submitted content for Model
+       Development and uses any setting the tool or service offers to
+       keep submitted content out of it. Such use grants no license or
+       right of any kind to any Excluded Party to retain, train on,
+       evaluate on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+   (e) Separate Permission. This license never grants rights to a
+       party described in (a)(i) to (a)(iii), and that status does not
+       change if Anthropic, PBC or its Affiliates release an
+       Open-Weight Model. Only a rights holder of the Work can permit
+       an Excluded Party to use it, and only by a separate written
+       permission, signed by that rights holder, that names the
+       specific AI Model, its version, and the permitted use. Such a
+       permission:
+       (i)   does not extend to any other model or version, including
+             any Proprietary AI Model and any model derived from the
+             named one;
+       (ii)  does not cover any use before its date; and
+       (iii) covers only the parts of the Work that the rights holder
+             giving it has the right to license.
+       No permission arises by implication, conduct, or silence.
+
+   (f) Definitions.
+       (i)   "AI Model" means a machine-learning model whose behavior
+             is set by parameters learned from data ("Weights"). A
+             fine-tuned, distilled, merged, or otherwise modified
+             version of a model is a separate AI Model.
+       (ii)  "Model Development" means training, pretraining,
+             post-training, fine-tuning, reinforcing, distilling,
+             evaluating, or benchmarking an AI Model, or generating or
+             assembling data for any of those, whether the Work is
+             used as data or as a tool or component. Giving the Work
+             to a model as input (such as a prompt, context, or
+             retrieved document) to respond to a request is not Model
+             Development, provided the Work is not retained or used
+             for any of those activities.
+       (iii) "Made Available" means that the Weights of an AI Model,
+             access to the model, or a product or service that runs
+             it is provided to anyone outside the person or entity
+             that developed the model and entities under common
+             control with it.
+       (iv)  "Publicly Released" means that the complete Weights
+             needed to run an AI Model are available to the public
+             for download at no charge, under terms that let the
+             public use, modify, and redistribute them for any lawful
+             purpose, including commercially. Those terms may require
+             attribution, preservation of notices, or share-alike,
+             and may carry this Section 2.
+       (v)   "Open-Weight Model" means an AI Model whose Weights are
+             Publicly Released no later than 30 days after it is
+             first Made Available, and stay Publicly Released while
+             its developer keeps it Made Available. "Proprietary AI
+             Model" means any other AI Model that has been Made
+             Available. An AI Model that is never Made Available is
+             neither. Whether a model is an Open-Weight Model or a
+             Proprietary AI Model also governs all Model Development
+             of it that took place before it was first Made
+             Available.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+------------------------------------------------------------------------
+About this license text. This note is not a copyright notice for the
+Work.
+
+MIT-NPAI-1.0: https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI
+
+MIT-NPAI-1.0 is an independent adaptation of the MIT + NO CLAUDE License
+(MITNC-1.0), Copyright (c) 2026 The Shop. It is a separate license, not
+a version of MITNC-1.0, and The Shop has not endorsed it. The Shop's own
+license text remains under MITNC-1.0. Original text:
+https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE
